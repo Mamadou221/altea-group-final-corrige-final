@@ -1,4 +1,3 @@
-
 "use client";
 import React, { createContext, useContext, useState, useEffect } from "react";
 
@@ -45,6 +44,8 @@ const translations = {
       description: "Altea Group est une entreprise innovante active dans l'immobilier, la construction, l'agronomie et l'import/export.",
       missionTitle: "Notre mission",
       missionText: "Créer des solutions durables et performantes pour accompagner la croissance de nos clients.",
+      visionTitle: "Notre vision",
+      visionText: "Être un acteur de référence en Afrique de l’Ouest grâce à la qualité, l’éthique et la proximité avec nos partenaires et clients.",
       valuesTitle: "Nos valeurs",
       values: ["Qualité", "Transparence", "Durabilité", "Proximité"],
       teamTitle: "Notre équipe",
@@ -107,6 +108,8 @@ const translations = {
       description: "Altea Group is an innovative company operating in real estate, construction, agronomy and import/export.",
       missionTitle: "Our mission",
       missionText: "Create sustainable and high-performance solutions to support our clients' growth.",
+      visionTitle: "Our vision",
+      visionText: "To become a benchmark player in West Africa through quality, ethics, and proximity with our partners and clients.",
       valuesTitle: "Our values",
       values: ["Quality", "Transparency", "Sustainability", "Proximity"],
       teamTitle: "Our team",
